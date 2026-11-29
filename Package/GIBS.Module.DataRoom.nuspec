@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
     <metadata>
         <id>$projectname$</id>
-        <version>1.2.5</version>
+        <version>11.0.0</version>
         <authors>GIBS</authors>
         <owners>GIBS</owners>
         <title>DataRoom</title>

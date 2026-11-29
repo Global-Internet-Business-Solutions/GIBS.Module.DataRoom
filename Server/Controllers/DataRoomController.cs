@@ -535,7 +535,7 @@ namespace GIBS.Module.DataRoom.Controllers
                     Name = request.FolderName,
                     ParentId = request.ParentFolderId,
                     SiteId = dataRoom.SiteId,
-                    Type = parentFolder.Type,
+                    //Type = parentFolder.Type,
                     Path = path,
                     Order = 1,
                     ImageSizes = parentFolder.ImageSizes,
@@ -940,7 +940,7 @@ namespace GIBS.Module.DataRoom.Controllers
                         {
                             SiteId = current.SiteId,
                             ParentId = current.FolderId,
-                            Type = current.Type,
+                            //Type = current.Type,
                             Name = segment,
                             Path = path,
                             Order = 1,
