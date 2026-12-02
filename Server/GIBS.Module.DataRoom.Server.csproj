@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk.Razor">
+﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
 
   <PropertyGroup>
     <TargetFramework>net11.0</TargetFramework>
@@ -21,6 +21,16 @@
 
   <ItemGroup>
     <Compile Remove="Services\DataRoomService.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="GIBS.Module.BannerCarousel.Server.csproj" />
+    <None Include="GIBS.Module.FleetFlow.Server.csproj" />
+    <None Include="GIBS.Module.Florist.Server.csproj" />
+    <None Include="GIBS.Module.NavigationHelper.Server.csproj" />
+    <None Include="GIBS.Module.OpenWeather.Server.csproj" />
+    <None Include="GIBS.Module.Recipe.Server.csproj" />
+    <None Include="GIBS.Module.TideCharts.Server.csproj" />
   </ItemGroup>
 
   <ItemGroup>

@@ -18,6 +18,16 @@
   </ItemGroup>
 
   <ItemGroup>
+    <None Include="GIBS.Module.BannerCarousel.Client.csproj" />
+    <None Include="GIBS.Module.FleetFlow.Client.csproj" />
+    <None Include="GIBS.Module.Florist.Client.csproj" />
+    <None Include="GIBS.Module.NavigationHelper.Client.csproj" />
+    <None Include="GIBS.Module.OpenWeather.Client.csproj" />
+    <None Include="GIBS.Module.Recipe.Client.csproj" />
+    <None Include="GIBS.Module.TideCharts.Client.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.0" />
     <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Authentication" Version="11.0.0" />
     <PackageReference Include="Microsoft.Extensions.Localization" Version="11.0.0" />

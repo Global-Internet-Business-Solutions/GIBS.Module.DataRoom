@@ -3,7 +3,7 @@
     <metadata>
         <id>$projectname$</id>
         <version>11.0.0</version>
-        <authors>GIBS</authors>
+        <authors>Joseph M Aucoin</authors>
         <owners>GIBS</owners>
         <title>DataRoom</title>
         <description>Secured Data Room Module for Oqtane</description>
@@ -17,39 +17,33 @@
         <summary></summary>
         <packageTypes>
             <packageType name="Dependency" />
-            <packageType name="Oqtane.Framework" version="10.1.2" />
+            <packageType name="Oqtane.Framework" version="11.0.0" />
         </packageTypes>
     </metadata>
     <files>
-        <file src="..\..\oqtane.framework\Oqtane.Server\bin\Release\$targetframework$\$ProjectName$.Client.Oqtane.dll" target="lib\$targetframework$" />
-        <file src="..\..\oqtane.framework\Oqtane.Server\bin\Release\$targetframework$\$ProjectName$.Client.Oqtane.pdb" target="lib\$targetframework$" />
-        <file src="..\..\oqtane.framework\Oqtane.Server\bin\Release\$targetframework$\$ProjectName$.Server.Oqtane.dll" target="lib\$targetframework$" />
-        <file src="..\..\oqtane.framework\Oqtane.Server\bin\Release\$targetframework$\$ProjectName$.Server.Oqtane.pdb" target="lib\$targetframework$" />
-        <file src="..\..\oqtane.framework\Oqtane.Server\bin\Release\$targetframework$\$ProjectName$.Shared.Oqtane.dll" target="lib\$targetframework$" />
-        <file src="..\..\oqtane.framework\Oqtane.Server\bin\Release\$targetframework$\$ProjectName$.Shared.Oqtane.pdb" target="lib\$targetframework$" />
+        <file src="..\Client\bin\Release\$targetframework$\$ProjectName$.Client.Oqtane.dll" target="lib\$targetframework$" />
+        <file src="..\Client\bin\Release\$targetframework$\$ProjectName$.Client.Oqtane.pdb" target="lib\$targetframework$" />
+        <file src="..\Server\bin\Release\$targetframework$\$ProjectName$.Server.Oqtane.dll" target="lib\$targetframework$" />
+        <file src="..\Server\bin\Release\$targetframework$\$ProjectName$.Server.Oqtane.pdb" target="lib\$targetframework$" />
+        <file src="..\Shared\bin\Release\$targetframework$\$ProjectName$.Shared.Oqtane.dll" target="lib\$targetframework$" />
+        <file src="..\Shared\bin\Release\$targetframework$\$ProjectName$.Shared.Oqtane.pdb" target="lib\$targetframework$" />
 
-      <!-- Localization satellite assemblies for de culture -->
-      <file src="..\..\oqtane.framework\Oqtane.Server\bin\Release\$targetframework$\de\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\de" />
-      <!-- Localization satellite assemblies for de-DE culture -->
-      <file src="..\..\oqtane.framework\Oqtane.Server\bin\Release\$targetframework$\de-DE\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\de-DE" />
-      <!-- Localization satellite assemblies for fr culture -->
-      <file src="..\..\oqtane.framework\Oqtane.Server\bin\Release\$targetframework$\fr\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\fr" />
-      <!-- Localization satellite assemblies for fr-FR culture -->
-      <file src="..\..\oqtane.framework\Oqtane.Server\bin\Release\$targetframework$\fr-FR\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\fr-FR" />
-      <!-- Localization satellite assemblies for es culture -->
-      <file src="..\..\oqtane.framework\Oqtane.Server\bin\Release\$targetframework$\es\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\es" />
-      <!-- Localization satellite assemblies for es-ES culture -->
-      <file src="..\..\oqtane.framework\Oqtane.Server\bin\Release\$targetframework$\es-ES\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\es-ES" />
-      <!-- Localization satellite assemblies for it culture -->
-      <file src="..\..\oqtane.framework\Oqtane.Server\bin\Release\$targetframework$\it\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\it" />
-      <!-- Localization satellite assemblies for it-IT culture -->
-      <file src="..\..\oqtane.framework\Oqtane.Server\bin\Release\$targetframework$\it-IT\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\it-IT" />
+      <file src="..\Client\bin\Release\$targetframework$\de\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\de" />
+      <file src="..\Client\bin\Release\$targetframework$\de-DE\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\de-DE" />
+      <file src="..\Client\bin\Release\$targetframework$\fr\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\fr" />
+      <file src="..\Client\bin\Release\$targetframework$\fr-FR\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\fr-FR" />
+      <file src="..\Client\bin\Release\$targetframework$\es\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\es" />
+      <file src="..\Client\bin\Release\$targetframework$\es-ES\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\es-ES" />
+      <file src="..\Client\bin\Release\$targetframework$\it\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\it" />
+      <file src="..\Client\bin\Release\$targetframework$\it-IT\$ProjectName$.Client.Oqtane.resources.dll" target="lib\$targetframework$\it-IT" />
 
-        <file src="..\Server\obj\Release\$targetframework$\staticwebassets\msbuild.$ProjectName$.Microsoft.AspNetCore.StaticWebAssetEndpoints.props" target="build\Microsoft.AspNetCore.StaticWebAssetEndpoints.props" />
-        <file src="..\Server\obj\Release\$targetframework$\staticwebassets\msbuild.$ProjectName$.Microsoft.AspNetCore.StaticWebAssets.props" target="build\Microsoft.AspNetCore.StaticWebAssets.props" />
-        <file src="..\Server\obj\Release\$targetframework$\staticwebassets\msbuild.build.$ProjectName$.props" target="build\$ProjectName$.props" />
-        <file src="..\Server\obj\Release\$targetframework$\staticwebassets\msbuild.buildMultiTargeting.$ProjectName$.props" target="buildMultiTargeting\$ProjectName$.props" />
-        <file src="..\Server\obj\Release\$targetframework$\staticwebassets\msbuild.buildTransitive.$ProjectName$.props" target="buildTransitive\$ProjectName$.props" />
+        <file src="..\Server\obj\Release\$targetframework$\staticwebassets\$ProjectName$.Server.Oqtane.PackageAssets.json" target="build\$ProjectName$.Server.Oqtane.PackageAssets.json" />
+        <file src="..\Server\obj\Release\$targetframework$\staticwebassets\msbuild.$ProjectName$.Server.Oqtane.Microsoft.AspNetCore.StaticWebAssets.targets" target="build\Microsoft.AspNetCore.StaticWebAssets.targets" />
+        <file src="..\Server\obj\Release\$targetframework$\staticwebassets\msbuild.build.$ProjectName$.Server.Oqtane.targets" target="build\$ProjectName$.targets" />
+        <file src="..\Server\obj\Release\$targetframework$\staticwebassets\msbuild.build.$ProjectName$.Server.Oqtane.targets" target="build\$ProjectName$.Server.Oqtane.targets" />
+        <file src="..\Server\obj\Release\$targetframework$\staticwebassets\msbuild.buildMultiTargeting.$ProjectName$.Server.Oqtane.targets" target="buildMultiTargeting\$ProjectName$.targets" />
+        <file src="..\Server\obj\Release\$targetframework$\staticwebassets\msbuild.buildMultiTargeting.$ProjectName$.Server.Oqtane.targets" target="buildMultiTargeting\$ProjectName$.Server.Oqtane.targets" />
+        <file src="..\Server\obj\Release\$targetframework$\staticwebassets\msbuild.buildTransitive.$ProjectName$.Server.Oqtane.targets" target="buildTransitive\$ProjectName$.targets" />
         <file src="..\Server\wwwroot\**\*.*" target="staticwebassets" />
         <file src="icon.png" target="" />
     </files>

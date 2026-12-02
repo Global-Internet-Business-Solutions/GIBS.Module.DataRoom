@@ -1,6 +1,6 @@
 # GIBS.Module.DataRoom
 
-Secure Data Room module for [Oqtane](https://github.com/oqtane/oqtane.framework), built with .NET 10.
+Secure Data Room module for [Oqtane](https://github.com/oqtane/oqtane.framework), built with .NET 11.
 
 ## Overview
 
@@ -47,7 +47,7 @@ Secure Data Room module for [Oqtane](https://github.com/oqtane/oqtane.framework)
 
 ## Tech Stack
 
-- .NET 10
+- .NET 11
 - ASP.NET Core
 - Oqtane Framework
 - Blazor (Client module UI)
@@ -62,7 +62,7 @@ Secure Data Room module for [Oqtane](https://github.com/oqtane/oqtane.framework)
 
 ## Prerequisites
 
-- Visual Studio 2026 (or compatible .NET 10 SDK tooling)
+- Visual Studio 2026 (or compatible .NET 11 SDK tooling)
 - Oqtane Framework source/build available locally (expected by project references)
 - SQL database configured for Oqtane host instance
 
@@ -71,26 +71,26 @@ Secure Data Room module for [Oqtane](https://github.com/oqtane/oqtane.framework)
 1. Clone this repository.
 2. Ensure Oqtane source exists at a relative path expected by project references:
    - `..\oqtane.framework\`
-3. Build Oqtane and this module in `Debug` first.
-4. Build this solution.
-5. Run Oqtane host and install/load the module.
+3. Use an existing Oqtane `Debug` build targeting `net11.0` and build the module projects.
+4. Install the release package in an Oqtane 11.0.0 host.
+
+The Package project's Debug post-build script copies files into the sibling framework checkout. Avoid that build when the checkout must remain unchanged.
 
 ## Build and Package
 
 From Visual Studio:
 
-- Build `Client`, `Server`, `Shared`
-- Build `Package` project in `Release` to generate module package output
+- Build `Package` in `Release` to build the module projects and create `Package/GIBS.Module.DataRoom.11.0.0.nupkg`.
+- Release packaging reads module outputs directly and does not deploy to the framework checkout. Install the resulting package through Oqtane.
+- Older DataRoom packages are removed only after the new package is successfully created.
 
-> The package metadata includes:
-> `<packageType name="Oqtane.Framework" version="10.1.2" />`  
-> Set this to the lowest Oqtane version that is verified in testing.
+The package declares Oqtane Framework 11.0.0 compatibility.
 
 ## Localization
 
 - Localization resource files are stored in `Client/Resources/GIBS.Module.DataRoom/`.
-- Supported cultures are packaged from the `Package` project during release/debug builds.
-- If you add or rename cultures, update `Package/debug.cmd`, `Package/release.cmd`, and `Package/GIBS.Module.DataRoom.nuspec` so the corresponding satellite assemblies are included in the `.nupkg`.
+- Release packages include the existing client satellite assemblies, including the full culture tags used by Oqtane language packs.
+- If you add or rename cultures, update `Package/debug.cmd` and `Package/GIBS.Module.DataRoom.nuspec` so the corresponding satellite assemblies are included.
 - Production localization depends on rebuilding and redeploying the package after resource changes.
 
 ## API Endpoints (Server)

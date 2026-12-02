@@ -13,6 +13,16 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Include="GIBS.Module.BannerCarousel.Shared.csproj" />
+    <None Include="GIBS.Module.FleetFlow.Shared.csproj" />
+    <None Include="GIBS.Module.Florist.Shared.csproj" />
+    <None Include="GIBS.Module.NavigationHelper.Shared.csproj" />
+    <None Include="GIBS.Module.OpenWeather.Shared.csproj" />
+    <None Include="GIBS.Module.Recipe.Shared.csproj" />
+    <None Include="GIBS.Module.TideCharts.Shared.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="System.ComponentModel.Annotations" Version="5.0.0" />
   </ItemGroup>
 
